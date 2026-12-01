@@ -1,7 +1,7 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gas',de,Energie,#1818e8,#1515e5,3,0.2650211305588489
+'Schnee',de,Wetterereignisse,#e81818,#e51515,3,0.22396134932121703
 'ÖPNV',de,Stadt,#ffff00,#ffff99,3,0.1949574846560995
-'Schnee',de,Wetterereignisse,#e81818,#e51515,3,0.18613418155437308
 'Heizung',de,Energie,#1818e8,#1515e5,3,0.1859476646403262
 'Wind',de,Wetterereignisse,#e81818,#e51515,3,0.1721046620264084
 'Dürre',de,Wetterereignisse,#e81818,#e51515,3,0.1661498774013936
