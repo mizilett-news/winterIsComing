@@ -3,9 +3,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Wein',de,Landwirtschaft,#18e818,#15e515,3,0.2329709589476915
 'Schnee',de,Wetterereignisse,#e81818,#e51515,3,0.219903148579165
 'Heizung',de,Energie,#1818e8,#1515e5,3,0.2101321695826848
+'Wind',de,Wetterereignisse,#e81818,#e51515,3,0.1785286399951744
 'ÖPNV',de,Stadt,#ffff00,#ffff99,3,0.1767618612094863
 'Dürre',de,Wetterereignisse,#e81818,#e51515,3,0.1745880310588704
-'Wind',de,Wetterereignisse,#e81818,#e51515,3,0.1721046620264084
 'Landwirtschaft',de,Landwirtschaft,#18e818,#15e515,3,0.1613599468873316
 'Rohrbruch',de,Energie,#1818e8,#1515e5,1,0.1465528829640652
 'Not',de,Stadt,#ffff00,#ffff99,3,0.1364249768582128
