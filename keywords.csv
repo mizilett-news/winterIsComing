@@ -13,7 +13,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kälte',de,Wetterereignisse,#e81818,#e51515,3,0.1335971388443705
 'Energiekosten',de,Energie,#1818e8,#1515e5,3,0.1316306951067775
 'Wohnungslose',de,Stadt,#ffff00,#ffff99,3,0.1237739932540014
-'Wärmepumpe',de,Energie,#1818e8,#1515e5,3,0.1174404009205609
+'Wärmepumpe',de,Energie,#1818e8,#1515e5,3,0.1184150994188404
 'Kältebus',de,Stadt,#ffff00,#ffff99,1,0.1160288978976936
 'Bewässerung',de,Landwirtschaft,#15e815,#15e515,2,0.110261622989378
 'Wärmebus',de,Stadt,#ffff00,#ffff99,1,0.1018485971276881
