@@ -1,9 +1,9 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gas',de,Energie,#1818e8,#1515e5,3,0.2531443176555894
-'Schnee',de,Wetterereignisse,#e81818,#e51515,3,0.2410187298029921
+'Schnee',de,Wetterereignisse,#e81818,#e51515,3,0.24249387033254327
 'Wein',de,Landwirtschaft,#18e818,#15e515,3,0.2329709589476915
 'Wind',de,Wetterereignisse,#e81818,#e51515,3,0.18853465581408
-'Heizung',de,Energie,#1818e8,#1515e5,3,0.18812135914528208
+'Heizung',de,Energie,#1818e8,#1515e5,3,0.188121359145282
 'ÖPNV',de,Stadt,#ffff00,#ffff99,3,0.1767618612094863
 'Dürre',de,Wetterereignisse,#e81818,#e51515,3,0.1745880310588704
 'Landwirtschaft',de,Landwirtschaft,#18e818,#15e515,3,0.1613599468873316
