@@ -21,5 +21,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Wärmebus',de,Stadt,#ffff00,#ffff99,1,0.0746957224247545
 'Tempolimit',de,Energie,#1818e8,#1515e5,2,0.065080372797709
 'Ackerbau',de,Landwirtschaft,#18e818,#15e515,2,0.0556448811103364
-'Pendlerpauschale',de,Energie,#1818e8,#1515e5,1,0.0140809191390056
+'Pendlerpauschale',de,Energie,#1818e8,#1515e5,1,0.01286899126815476
 'Folientunnel',de,Landwirtschaft,#18e818,#15e515,1,0.0010963106696728
