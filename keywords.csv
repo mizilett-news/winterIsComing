@@ -10,8 +10,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Landwirtschaft',de,Landwirtschaft,#18e818,#15e515,3,0.1613599468873316
 'Rohrbruch',de,Energie,#1818e8,#1515e5,1,0.1465528829640652
 'Not',de,Stadt,#ffff00,#ffff99,3,0.139121803511299
+'Energiekosten',de,Energie,#1818e8,#1515e5,3,0.13502320402257906
 'Kälte',de,Wetterereignisse,#e81818,#e51515,3,0.1335971388443705
-'Energiekosten',de,Energie,#1818e8,#1515e5,3,0.1316306951067775
 'Wohnungslose',de,Stadt,#ffff00,#ffff99,3,0.1237739932540014
 'Kältebus',de,Stadt,#ffff00,#ffff99,1,0.1160288978976936
 'Bewässerung',de,Landwirtschaft,#15e815,#15e515,2,0.110261622989378
