@@ -2,15 +2,15 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Wein',de,Landwirtschaft,#18e818,#15e515,3,0.2541050330365722
 'Gas',de,Energie,#1818e8,#1515e5,3,0.2474145522799782
 'Schnee',de,Wetterereignisse,#e81818,#e51515,3,0.2424938703325432
+'Heizung',de,Energie,#1818e8,#1515e5,3,0.21732088415488
 'Wind',de,Wetterereignisse,#e81818,#e51515,3,0.1970394242601498
-'Heizung',de,Energie,#1818e8,#1515e5,3,0.1797792166528
 'ÖPNV',de,Stadt,#ffff00,#ffff99,3,0.1767618612094863
 'Dürre',de,Wetterereignisse,#e81818,#e51515,3,0.1745880310588704
 'E-Auto',de,Stadt,#ffff00,#ffff99,3,0.1694457844974732
 'Landwirtschaft',de,Landwirtschaft,#18e818,#15e515,3,0.1613599468873316
 'Rohrbruch',de,Energie,#1818e8,#1515e5,1,0.1465528829640652
 'Not',de,Stadt,#ffff00,#ffff99,3,0.139121803511299
-'Energiekosten',de,Energie,#1818e8,#1515e5,3,0.13502320402257906
+'Energiekosten',de,Energie,#1818e8,#1515e5,3,0.135023204022579
 'Kälte',de,Wetterereignisse,#e81818,#e51515,3,0.1335971388443705
 'Wohnungslose',de,Stadt,#ffff00,#ffff99,3,0.1237739932540014
 'Kältebus',de,Stadt,#ffff00,#ffff99,1,0.1160288978976936
