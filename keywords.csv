@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Schnee',de,Wetterereignisse,#e81818,#e51515,3,0.23835939205538897
+'Schnee',de,Wetterereignisse,#e81818,#e51515,3,0.2383593920553889
 'Gas',de,Energie,#1818e8,#1515e5,3,0.2315282417456737
 'Wein',de,Landwirtschaft,#18e818,#15e515,3,0.2304911320507415
 'Rohrbruch',de,Energie,#1818e8,#1515e5,2,0.2250199955194554
@@ -21,5 +21,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Tempolimit',de,Energie,#1818e8,#1515e5,2,0.0784511100598708
 'Wärmebus',de,Stadt,#ffff00,#ffff99,1,0.0637913940610413
 'Ackerbau',de,Landwirtschaft,#18e818,#15e515,2,0.0556448811103364
-'Pendlerpauschale',de,Energie,#1818e8,#1515e5,1,0.0118388225779314
+'Pendlerpauschale',de,Energie,#1818e8,#1515e5,1,0.010963179191241689
 'Folientunnel',de,Landwirtschaft,#18e818,#15e515,1,0.0010963106696728
