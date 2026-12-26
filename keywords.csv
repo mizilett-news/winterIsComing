@@ -9,10 +9,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Dürre',de,Wetterereignisse,#e81818,#e51515,3,0.1745880310588704
 'E-Auto',de,Stadt,#ffff00,#ffff99,3,0.1694457844974732
 'Landwirtschaft',de,Landwirtschaft,#18e818,#15e515,3,0.1613599468873316
-'Not',de,Stadt,#ffff00,#ffff99,3,0.15195970104912027
+'Not',de,Stadt,#ffff00,#ffff99,3,0.1519597010491202
+'Wohnungslose',de,Stadt,#ffff00,#ffff99,3,0.1440729899801869
 'Energiekosten',de,Energie,#1818e8,#1515e5,3,0.135023204022579
 'Kälte',de,Wetterereignisse,#e81818,#e51515,3,0.1335971388443705
-'Wohnungslose',de,Stadt,#ffff00,#ffff99,3,0.1237739932540014
 'Kältebus',de,Stadt,#ffff00,#ffff99,1,0.1160288978976936
 'Bewässerung',de,Landwirtschaft,#15e815,#15e515,2,0.110261622989378
 'Wärmepumpe',de,Energie,#1818e8,#1515e5,3,0.1056074995060143
