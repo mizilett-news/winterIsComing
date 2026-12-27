@@ -1,7 +1,7 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gas',de,Energie,#1818e8,#1515e5,3,0.2315282417456737
-'Rohrbruch',de,Energie,#1818e8,#1515e5,2,0.2250199955194554
 'Heizung',de,Energie,#1818e8,#1515e5,3,0.2232524492735834
+'Rohrbruch',de,Energie,#1818e8,#1515e5,2,0.22201707119153707
 'Schnee',de,Wetterereignisse,#e81818,#e51515,3,0.2212085418834442
 'Wein',de,Landwirtschaft,#18e818,#15e515,3,0.2194732522431302
 'Wind',de,Wetterereignisse,#e81818,#e51515,3,0.1970394242601498
@@ -9,7 +9,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Dürre',de,Wetterereignisse,#e81818,#e51515,3,0.1745880310588704
 'E-Auto',de,Stadt,#ffff00,#ffff99,3,0.1694457844974732
 'Not',de,Stadt,#ffff00,#ffff99,3,0.1519597010491202
-'Landwirtschaft',de,Landwirtschaft,#18e818,#15e515,3,0.14853531926599656
+'Landwirtschaft',de,Landwirtschaft,#18e818,#15e515,3,0.1485353192659965
 'Wohnungslose',de,Stadt,#ffff00,#ffff99,3,0.1440729899801869
 'Energiekosten',de,Energie,#1818e8,#1515e5,3,0.135023204022579
 'Kälte',de,Wetterereignisse,#e81818,#e51515,3,0.1335971388443705
