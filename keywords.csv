@@ -1,11 +1,11 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gas',de,Energie,#1818e8,#1515e5,3,0.2315282417456737
 'Schnee',de,Wetterereignisse,#e81818,#e51515,3,0.2248104874191093
-'Heizung',de,Energie,#1818e8,#1515e5,3,0.2232524492735834
 'Rohrbruch',de,Energie,#1818e8,#1515e5,2,0.222017071191537
+'Heizung',de,Energie,#1818e8,#1515e5,3,0.21481221705495968
 'Wärmebus',de,Stadt,#ffff00,#ffff99,2,0.2043726999518851
 'Not',de,Stadt,#ffff00,#ffff99,3,0.1977737995281158
-'Wind',de,Wetterereignisse,#e81818,#e51515,3,0.19699918562112734
+'Wind',de,Wetterereignisse,#e81818,#e51515,3,0.1969991856211273
 'Wein',de,Landwirtschaft,#18e818,#15e515,3,0.1961632949622162
 'Dürre',de,Wetterereignisse,#e81818,#e51515,3,0.1745880310588704
 'E-Auto',de,Stadt,#ffff00,#ffff99,3,0.1717237845501249
